@@ -10,6 +10,7 @@ Ray's personal [NUR](https://github.com/nix-community/NUR) repository
 | Attribute | Documentation |
 | --- | --- |
 | `ab-download-manager` | [Usage](pkgs/ab-download-manager/README.md) |
+| `age` | [Upstream](https://github.com/FiloSottile/age) |
 | `alger-music-player` | [Upstream](https://github.com/algerkong/AlgerMusicPlayer) |
 | `antigravity-cli` | [Upstream](https://antigravity.google/product/antigravity-cli) |
 | `antigravity-hub` | [Upstream](https://antigravity.google/product/antigravity) |
