@@ -25,6 +25,7 @@ Ray's personal [NUR](https://github.com/nix-community/NUR) repository
 | `dingtalk` | [Upstream](https://www.dingtalk.com/) |
 | `firefoxpwa-xwayland` | [Usage](pkgs/firefoxpwa-xwayland/README.md) |
 | `flutter-rust-bridge-codegen` | [Upstream](https://github.com/fzyzcjy/flutter_rust_bridge) |
+| `google-colab-cli` | [Upstream](https://github.com/googlecolab/google-colab-cli) |
 | `gradle-language-server` | [Usage](pkgs/gradle-language-server/README.md) |
 | `haimacloud` | [Upstream](https://pc.haimacloud.com/) |
 | `herdr` | [Upstream](https://github.com/herdrdev/herdr) |
